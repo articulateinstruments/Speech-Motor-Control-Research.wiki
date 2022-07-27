@@ -3,5 +3,5 @@ Welcome to the documentation for this Speech Motor Control Research resource.
 This wiki is currently under construction, and this page is a placeholder. 
 
 Biomechanical model demonstrating how one of 5 sectros of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
-![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif)
+![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif){:height="369px" width="333px"}
 !
