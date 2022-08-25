@@ -3,7 +3,7 @@ Welcome to the documentation for this Speech Motor Control Research resource.
 This wiki is currently under construction, and this page is a placeholder. 
 <p>
 Vocal tract anatomy <br>
-A history of lingual anatomy -  
+ 
 [A history of lingual anatomy.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/files/9423355/A.history.of.lingual.anatomy.pdf)
 
 
