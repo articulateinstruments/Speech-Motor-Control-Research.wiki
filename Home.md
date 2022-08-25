@@ -1,11 +1,13 @@
 Welcome to the documentation for this Speech Motor Control Research resource. 
 
 This wiki is currently under construction, and this page is a placeholder. 
-Vocal tract anatomy
+<p>
+Vocal tract anatomy <br>
+A history of lingual anatomy -  
 [A history of lingual anatomy.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/files/9423355/A.history.of.lingual.anatomy.pdf)
 
 
 <!--- ![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif) --->
 
-<img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="516" height="466">
+<img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="516" height="466"><br>
 Biomechanical model demonstrating how one of 5 sectros of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
