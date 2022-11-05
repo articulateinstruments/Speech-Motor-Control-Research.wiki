@@ -11,4 +11,9 @@ Vocal tract anatomy <br>
 <!--- ![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif) --->
 
 <img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="516" height="466"><br>
-Biomechanical model demonstrating how one of 5 sectros of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
+Biomechanical model demonstrating how one of 5 sectors of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
+
+<p>
+Poster Speech Motor Control conference (03/11/22) The compartmental tongue: Evidence for independent neuromuscular control of six sectors of the oropharyngeal cavity [Ultrafest2022 Glossometrics.pptm]
+<p>
+Presentation from Ultrafest X (03/11/22) Glossometry: A cross speaker measure of tongue control [Ultrafest2022 Glossometrics.pptm]
