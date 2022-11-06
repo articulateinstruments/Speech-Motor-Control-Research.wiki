@@ -14,7 +14,8 @@ Vocal tract anatomy <br>
 Biomechanical model demonstrating how one of 5 sectors of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
 
 <p>
-Poster Speech Motor Control conference (25/08/22) The compartmental tongue: Evidence for independent neuromuscular control of six sectors of the oropharyngeal cavity [SMC poster - The compartmental tongue](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/f86b61a05eba01d4c3198c15d80f9c8c4489ab94/SMC%20poster%20Alan%20Wrench%20-%20The%20compartmental%20tongue.pdf)
+Poster Speech Motor Control conference (25/08/22) The compartmental tongue: Evidence for independent neuromuscular control of six sectors of the oropharyngeal cavity 
+[SMC poster - The compartmental tongue](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/f86b61a05eba01d4c3198c15d80f9c8c4489ab94/SMC%20poster%20Alan%20Wrench%20-%20The%20compartmental%20tongue.pdf)
 
 <p>
 
