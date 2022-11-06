@@ -19,4 +19,6 @@ Poster Speech Motor Control conference (25/08/22) The compartmental tongue: Evid
 [SMC poster - The compartmental tongue](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/f86b61a05eba01d4c3198c15d80f9c8c4489ab94/SMC%20poster%20Alan%20Wrench%20-%20The%20compartmental%20tongue.pdf)
 
 <p>
-Presentation from Ultrafest X (03/11/22) Glossometry: A cross speaker measure of tongue control [Ultrafest2022 Glossometrics.pptm]
+
+Presentation from Ultrafest X (03/11/22) Glossometry: A cross speaker measure of tongue control [Ultrafest2022 Glossometrics.pptm](https://www.dropbox.com/s/ag154gs3rrfmz6y/Ultrafest2022%20Glossometrics%20.pptm?dl=0)
+
