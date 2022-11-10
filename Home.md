@@ -16,6 +16,10 @@ Biomechanical model demonstrating how one of 5 sectors of the tongue body may be
 <p>
 International Congress of Phonetic Sciences (11/08/15)  <a href="https://www.dropbox.com/s/z5tb18cr9v2gmxe/ICPhS2015-final.pptm?dl=0">ICPhs2015 presentation - Towards a 3D tongue model for parameterising ultrasound data</a>
 
+
+<p>
+Speech Motor Control conference (25/08/17)  <a href="https://www.dropbox.com/scl/fi/qtxpvdw30dmburav7ph8m/Pulse-step-equilibrium-motor-control.pptx?dl=0&rlkey=qbcfmlnvwtxpmomljpkjnvres">SMC2017 presentation - Pulse Step equilibrium model of motor control</a>
+
 <p>
 Poster Progress in Motor Control conference (09/07/19) The equilibrium hypothesis reimagined: Final position control <a href="https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/main/PMC2019%20poster10a.pdf">PMC2019 poster - The equilibrium hypothesis reimagined</a>
 
