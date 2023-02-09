@@ -6,7 +6,7 @@ Vocal tract anatomy <br>
  
 [A history of lingual anatomy.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/files/9423355/A.history.of.lingual.anatomy.pdf)
 
-[The Compartmental Tongue.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/files/9423747/The.Compartmental.Tongue.pdf)
+[The Compartmental Tongue.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/files/10699585/The.Compartmental.Tongue.pdf)
 
 <!--- ![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif) --->
 
