@@ -10,7 +10,7 @@ Vocal tract anatomy <br>
 
 <!--- ![Genioglossus Sector model](https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif) --->
 
-<img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="258" height="233"><br>
+<img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="332" height="300">
 <!--- ![Ultrasound of grooving and doming of tongue in coronal section](.Media/groove dome.gif) --->
 <img src="https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/68375eb129e2e4f22ecb85b01e3264c4c394bab4/.Media/groove%20dome.gif" alt="Ultrasound coronal video of grooving and doming" width="516" height="466"><br>
 
