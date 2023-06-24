@@ -12,7 +12,7 @@ Vocal tract anatomy <br>
 
 <img src="https://user-images.githubusercontent.com/86958613/181027523-1681fcb6-26f9-4f9c-9181-e2d8d3caa09f.gif" alt="Genioglossus Sector model" width="516" height="466"><br>
 <!--- ![Ultrasound of grooving and doming of tongue in coronal section](.Media/groove dome.gif) --->
-<img src="https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/68375eb129e2e4f22ecb85b01e3264c4c394bab4/.Media/groove%20dome.gif)" alt="Ultrasound coronal video of grooving and doming" width="516" height="466"><br>
+<img src="https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/68375eb129e2e4f22ecb85b01e3264c4c394bab4/.Media/groove%20dome.gif" alt="Ultrasound coronal video of grooving and doming" width="516" height="466"><br>
 
 Biomechanical model demonstrating how one of 5 sectors of the tongue body may be controlled by contraction of Genioglossus neuromuscular compartment (NMC), Verticalis NMC and Transversus NMC
 
