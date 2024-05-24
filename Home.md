@@ -35,5 +35,5 @@ Poster Speech Motor Control conference (25/08/22) The compartmental tongue: Evid
 Presentation from Ultrafest X (03/11/22) Glossometry: A cross speaker measure of tongue control [Ultrafest2022 Glossometrics.pptm](https://www.dropbox.com/s/ag154gs3rrfmz6y/Ultrafest2022%20Glossometrics%20.pptm?dl=0)
 
 <p>
-Poster International Speech Production Seminar, Autrans, France (14-17 May 2024) A Pulse-Step model of speech motor control: Evidence for an extrinsic pacemaker 
+Poster International Speech Production Seminar, Autrans, France (14-17 May 2024) A Pulse-Step model of speech motor control: Evidence for an extrinsic pacemaker [A pulse-step model of speech motor control.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/main/A%20pulse-step%20model%20of%20speech%20motor%20control%20V3.pdf)
 
