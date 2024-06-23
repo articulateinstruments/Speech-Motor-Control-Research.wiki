@@ -37,4 +37,6 @@ Presentation from Ultrafest X (03/11/22) Glossometry: A cross speaker measure of
 <p>
 
 Poster International Speech Production Seminar, Autrans, France (14-17 May 2024) A Pulse-Step model of speech motor control: Evidence for an extrinsic pacemaker [A pulse-step model of speech motor control.pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/main/A%20pulse-step%20model%20of%20speech%20motor%20control%20V3.pdf)
+<p>
 
+Poster Ultrafest, Aizu, Japan (24-25 June 2024) Improving ultrasound pose estimation accuracy by training on co-registered EMA data [Improving ultrasound pose estimation accuracy .pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/3460d3efc9551316fd956d8eb66f05033391c8d4/Poster%20-%20Improving%20ultrasound%20pose%20estimation%20accuracy%20.pdf)
