@@ -41,6 +41,5 @@ Poster International Speech Production Seminar, Autrans, France (14-17 May 2024)
 
 Poster Ultrafest, Aizu, Japan (24-25 June 2024) Improving ultrasound pose estimation accuracy by training on co-registered EMA data [Improving ultrasound pose estimation accuracy .pdf](https://github.com/articulateinstruments/Speech-Motor-Control-Research/blob/3460d3efc9551316fd956d8eb66f05033391c8d4/Poster%20-%20Improving%20ultrasound%20pose%20estimation%20accuracy%20.pdf)
 <p>
-The compartmental tongue podcast 
-https://github.com/user-attachments/assets/a6bb5cd7-9bff-4e88-9a2a-da91c9d7928f
+![The compartmental tongue podcast] (https://github.com/user-attachments/assets/a6bb5cd7-9bff-4e88-9a2a-da91c9d7928f)
 
